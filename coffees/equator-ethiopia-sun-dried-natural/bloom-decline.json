@@ -1,0 +1,55 @@
+{
+  "label": "Giji Bloom Decline [AI]",
+  "type": "pro",
+  "description": "Light natural Ethiopia, Guji/Hambela. Blueberry, jasmine tea, cocoa nibs. 18g in / 45g out (1:2.5). DF64 ~9.5. Extended bloom tames natural intensity; 8 bar peak declining to 6 for clarity over a gassy, dense high-altitude puck.",
+  "temperature": 94,
+  "phases": [
+    {
+      "name": "Fill",
+      "phase": "preinfusion",
+      "valve": 1,
+      "duration": 5,
+      "temperature": 0,
+      "transition": { "type": "instant", "duration": 0, "adaptive": true },
+      "pump": { "target": "flow", "pressure": 2, "flow": 2 }
+    },
+    {
+      "name": "Bloom",
+      "phase": "preinfusion",
+      "valve": 1,
+      "duration": 12,
+      "temperature": 0,
+      "transition": { "type": "instant", "duration": 0, "adaptive": true },
+      "pump": { "target": "pressure", "pressure": 0, "flow": 0 }
+    },
+    {
+      "name": "Ramp",
+      "phase": "brew",
+      "valve": 1,
+      "duration": 4,
+      "temperature": 0,
+      "transition": { "type": "linear", "duration": 4, "adaptive": true },
+      "pump": { "target": "pressure", "pressure": 8, "flow": 0 },
+      "targets": [{ "type": "pressure", "operator": "gte", "value": 8 }]
+    },
+    {
+      "name": "Hold",
+      "phase": "brew",
+      "valve": 1,
+      "duration": 8,
+      "temperature": 0,
+      "transition": { "type": "instant", "duration": 0, "adaptive": true },
+      "pump": { "target": "pressure", "pressure": 8, "flow": 0 }
+    },
+    {
+      "name": "Decline",
+      "phase": "decline",
+      "valve": 1,
+      "duration": 50,
+      "temperature": 0,
+      "transition": { "type": "linear", "duration": 30, "adaptive": true },
+      "pump": { "target": "pressure", "pressure": 6, "flow": 0 },
+      "targets": [{ "type": "volumetric", "operator": "gte", "value": 45 }]
+    }
+  ]
+}

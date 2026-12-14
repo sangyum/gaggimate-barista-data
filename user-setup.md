@@ -35,9 +35,9 @@
 
 ## Active Coffee
 
-- **Coffee**: Bird Rock Coffee Roasters Winter Swell Seasonal Blend
-- **Directory**: `coffees/bird-rock-winter-swell/`
-- **Roast Date**: ~Nov 4, 2026 (inferred from lot code WS3091104261)
+- **Coffee**: Equator Coffees Ethiopia Sun Dried Natural (Giji / Guji)
+- **Directory**: `coffees/equator-ethiopia-sun-dried-natural/`
+- **Roast Date**: Dec 8, 2026
 
 ## Bluetooth Scale & Auto-Stop
 
