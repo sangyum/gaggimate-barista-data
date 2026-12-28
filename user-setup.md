@@ -35,9 +35,9 @@
 
 ## Active Coffee
 
-- **Coffee**: Equator Coffees Ethiopia Sun Dried Natural (Giji / Guji)
-- **Directory**: `coffees/equator-ethiopia-sun-dried-natural/`
-- **Roast Date**: Dec 8, 2026
+- **Coffee**: Bird Rock Blend (Costco) — bag 2
+- **Directory**: `coffees/bird-rock-blend/`
+- **Roast Date**: ~Oct 12, 2026 (inferred from lot code `BR2861012261`; best-by 04/12/27)
 
 ## Bluetooth Scale & Auto-Stop
 
